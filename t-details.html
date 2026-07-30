@@ -20,7 +20,7 @@
     --nav:#12243e;
     --nav-text:#d9e4f5;
     --success:#20ad68;
-    --success-light:#eafaf1;
+    --success-light:#fbfdfb;
     --warning:#f59f2f;
     --danger:#ed4b5e;
     --danger-light:#fff0f2;
@@ -119,6 +119,17 @@
   .qa-btn:hover{border-color:var(--primary);color:var(--primary);background:var(--primary-light);transform:translateY(-1px);box-shadow:var(--shadow-md)}
   .qa-btn:hover .icon{color:var(--primary)}
   .qa-btn:active{transform:translateY(0)}
+  .quick-actions .qa-btn:nth-child(1){background:#eef6ff;border-color:#bfdbfe;color:#2563eb}
+  .quick-actions .qa-btn:nth-child(2){background:#f3f0ff;border-color:#d8b4fe;color:#7c3aed}
+  .quick-actions .qa-btn:nth-child(3){background:#ecfdf5;border-color:#bbf7d0;color:#16a34a}
+  .quick-actions .qa-btn:nth-child(4){background:#fff7ed;border-color:#fed7aa;color:#ea580c}
+  .quick-actions .qa-btn:nth-child(5){background:#f0fdfa;border-color:#99f6e4;color:#0f766e}
+  .quick-actions .qa-btn:nth-child(6){background:#fefce8;border-color:#fde68a;color:#a16207}
+  .quick-actions .qa-btn:nth-child(7){background:#eff6ff;border-color:#c7d2fe;color:#4338ca}
+  .quick-actions .qa-btn:nth-child(8){background:#fffafa;border-color:#fecaca;color:#dc2626}
+  .quick-actions .qa-btn .icon{color:currentColor}
+  .quick-actions .qa-btn:hover{filter:brightness(.97);transform:translateY(-1px)}
+
 
   /* ── Stat grid ─────────────────────────────────── */
   .stat-card-grid{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);margin-bottom:14px;padding:16px 18px;box-shadow:var(--shadow-sm)}
@@ -438,7 +449,7 @@ const STATUS_COLORS = {
   new:['#eff6ff','#2563eb','#bfdbfe'], inspection:['#fff7ed','#c2410c','#fed7aa'],
   review:['#fefce8','#a16207','#fde68a'], audit:['#faf5ff','#7c3aed','#ddd6fe'],
   approved:['#f0fdf4','#15803d','#bbf7d0'], sent:['#f0f9ff','#0369a1','#bae6fd'],
-  cancelled:['#fef2f2','#b91c1c','#fecaca'], pending:['#f8fafc','#475569','#e2e8f0'],
+  cancelled:['#fffafa','#b91c1c','#fecaca'], pending:['#f8fafc','#475569','#e2e8f0'],
 };
 function paintStatus(){
   const sel = document.getElementById('statusSelect');

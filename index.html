@@ -439,7 +439,9 @@
     }
 
     function actionButton(icon,count,tx){
-      if(icon==='eye'){ return `<button class="act" data-action-icon="eye" title="">${ICONS.eye}</button>`; }
+      if(icon==='eye'){
+        return `<button class="act" data-action-icon="eye" data-open-tx="${tx.id}" title="">${ICONS.eye}</button>`;
+      }
       if(icon==='more'){ return `<button class="act more" data-action-icon="more" title="">${ICONS.more}</button>`; }
       return `<button class="act" data-action-icon="${icon}" data-open-tx="${tx.id}" title="">${ICONS[icon]}${count?`<span class="count">${count}</span>`:''}</button>`;
     }
