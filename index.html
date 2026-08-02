@@ -369,8 +369,21 @@
     }
 
     document.getElementById('sidebarToggle').addEventListener('click',()=>{
-      if(innerWidth<850) app.classList.toggle('mobile-open');
-      else app.classList.toggle('sidebar-closed');
+      if(innerWidth<850){
+        app.classList.toggle('mobile-open');
+      }else{
+        app.classList.toggle('sidebar-closed');
+      }
+    });
+
+    // Close the mobile sidebar when tapping outside it
+    document.addEventListener('click',(e)=>{
+      if(innerWidth>=850) return;
+      if(!app.classList.contains('mobile-open')) return;
+      const sidebar=document.querySelector('.sidebar');
+      const toggle=document.getElementById('sidebarToggle');
+      if(sidebar.contains(e.target) || toggle.contains(e.target)) return;
+      app.classList.remove('mobile-open');
     });
 
     function goToTransaction(id){
